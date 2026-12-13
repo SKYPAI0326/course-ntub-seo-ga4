@@ -18,16 +18,16 @@
 <link rel="canonical" href="https://skypai0326.github.io/course-ntub-seo-ga4/index.html">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--c-bg:#f5f3ee;--c-surface:#edeae3;--c-card:#ffffff;--c-border:#d8d4cb;--c-border-soft:#e8e4da;--c-text:#2c2b28;--c-muted:#7a766d;--c-faint:#bcb8ae;--c-a1:#b5703a;--c-a2:#c9963a;--c-main:#c9963a;--radius:4px;--radius-sm:3px}
+:root{--c-bg:#f7fafc;--c-surface:#eef3f9;--c-card:#fcfdfe;--c-border:#dee7ef;--c-border-soft:#e8eef4;--c-text:#344552;--c-muted:#586c80;--c-faint:#5d7083;--c-a1:#147685;--c-a2:#147685;--c-main:#147685;--radius:4px;--radius-sm:3px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-text);min-height:100vh;word-break:break-word;overflow-wrap:break-word;-webkit-text-size-adjust:100%;text-size-adjust:100%;line-height:1.8}
-.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(245,243,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
+.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(247,250,252,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
 .logo{font-family:'Shippori Mincho',serif;font-weight:700;font-size:1.05rem;color:var(--c-text);letter-spacing:.05em;text-decoration:none}
 .topbar-divider{width:1px;height:18px;background:var(--c-border)}
 .topbar-sub{font-size:.8rem;color:var(--c-muted)}
 .spacer{flex:1}.topbar-search{font-size:.78rem;color:var(--c-muted);text-decoration:none;border:1px solid var(--c-border);background:var(--c-card);padding:5px 14px;border-radius:var(--radius,6px);display:inline-flex;align-items:center;gap:6px;transition:border-color .2s,color .2s;margin-right:8px}.topbar-search:hover{color:var(--c-text);border-color:var(--c-text)}
-.topbar-tag{font-size:.75rem;color:var(--c-main);border:1px solid rgba(201,150,58,.3);background:rgba(201,150,58,.08);padding:3px 12px;border-radius:99px;font-weight:500}
+.topbar-tag{font-size:.75rem;color:var(--c-main);border:1px solid rgba(20,118,133,.3);background:rgba(20,118,133,.08);padding:3px 12px;border-radius:99px;font-weight:500}
 .back-link{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;color:var(--c-muted);text-decoration:none;margin-bottom:4px}
 .back-link:hover{color:var(--c-main)}
 .hero{padding:80px 48px 64px;max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
@@ -49,7 +49,7 @@ body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-
 .tool-card{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:24px 22px}
 .tool-icon{font-size:1.45rem;margin-bottom:12px}
 .tool-name{font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:700;color:var(--c-text);margin-bottom:6px}
-.tool-badge{display:inline-block;font-size:.68rem;color:var(--c-main);border:1px solid rgba(201,150,58,.3);padding:1px 8px;border-radius:99px;margin-bottom:10px;font-weight:500}
+.tool-badge{display:inline-block;font-size:.68rem;color:var(--c-main);border:1px solid rgba(20,118,133,.3);padding:1px 8px;border-radius:99px;margin-bottom:10px;font-weight:500}
 .tool-desc{font-size:.8rem;color:var(--c-muted);line-height:1.7}
 .modules-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .module-card{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s;display:flex;flex-direction:column}
@@ -84,7 +84,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .next-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .next-card{display:block;background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius,6px);padding:20px 22px;text-decoration:none;color:inherit;transition:border-color .2s,transform .15s}
 .next-card:hover{border-color:var(--c-text);transform:translateY(-2px)}
-.next-card-name{font-family:'Noto Serif TC','Shippori Mincho',serif;font-size:1rem;font-weight:700;color:var(--c-text);line-height:1.45;margin-bottom:8px}
+.next-card-name{font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:700;color:var(--c-text);line-height:1.45;margin-bottom:8px}
 .next-card-why{font-size:.8rem;color:var(--c-muted);line-height:1.7;margin-bottom:12px;min-height:3em}
 .next-card-arrow{font-size:.78rem;color:var(--c-main);font-weight:500;display:inline-flex;align-items:center;gap:4px}
 .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--c-text);color:#fff;padding:10px 16px;border-radius:0 0 6px 0;font-size:.85rem;text-decoration:none}.skip-link:focus{left:0}
@@ -93,10 +93,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 .assets-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .assets-card{display:block;background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:20px 22px;text-decoration:none;color:inherit;transition:border-color .2s,transform .15s}
 .assets-card:hover{border-color:var(--c-a1);transform:translateY(-2px)}
-.assets-card.featured{background:rgba(181,112,58,.05);border-color:rgba(181,112,58,.3)}
+.assets-card.featured{background:rgba(20,118,133,.05);border-color:rgba(20,118,133,.3)}
 .assets-tag{display:inline-block;font-size:.68rem;color:var(--c-muted);letter-spacing:1px;font-weight:500;margin-bottom:8px;text-transform:uppercase}
 .assets-card.featured .assets-tag{color:var(--c-a1)}
-.assets-name{font-family:'Noto Serif TC','Shippori Mincho',serif;font-size:1rem;font-weight:700;color:var(--c-text);line-height:1.45;margin-bottom:8px}
+.assets-name{font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:700;color:var(--c-text);line-height:1.45;margin-bottom:8px}
 .assets-why{font-size:.8rem;color:var(--c-muted);line-height:1.7;margin-bottom:12px;min-height:3em}
 .assets-arrow{font-size:.78rem;color:var(--c-main);font-weight:500;display:inline-flex;align-items:center;gap:4px}
 .assets-card.featured .assets-arrow{color:var(--c-a1)}
@@ -104,15 +104,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 </head>
 <body>
 <style id="_gs">
-#_gate{position:fixed;inset:0;z-index:9999;background:#f5f3ee;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
-#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fff;border:1px solid #d8d4cb;border-radius:6px;text-align:center}
-#_gate-title{font-family:'Noto Serif TC',serif;font-size:1.35rem;font-weight:700;color:#2c2b28;margin-bottom:8px}
-#_gate-sub{font-size:.8rem;color:#8c8880;margin-bottom:28px;line-height:1.7}
-#_gate-input{width:100%;padding:10px 14px;border:1px solid #d8d4cb;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f5f3ee;color:#2c2b28;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
-#_gate-input:focus{border-color:#6b7fa3;background:#fff}
-#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#6b7fa3;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
-#_gate-btn:hover{background:#5c6f91}
-#_gate-err{font-size:.76rem;color:#b5703a;margin-top:10px;min-height:16px}
+#_gate{position:fixed;inset:0;z-index:9999;background:#f7fafc;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
+#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fcfdfe;border:1px solid #dee7ef;border-radius:6px;text-align:center}
+#_gate-title{font-family:'Shippori Mincho',serif;font-size:1.35rem;font-weight:700;color:#344552;margin-bottom:8px}
+#_gate-sub{font-size:.8rem;color:#586c80;margin-bottom:28px;line-height:1.7}
+#_gate-input{width:100%;padding:10px 14px;border:1px solid #dee7ef;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f7fafc;color:#344552;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
+#_gate-input:focus{border-color:#147685;background:#fcfdfe}
+#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#147685;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
+#_gate-btn:hover{background:#0f5f6c}
+#_gate-err{font-size:.76rem;color:#9a463d;margin-top:10px;min-height:16px}
 </style>
 <div id="_gate">
   <div id="_gate-box">
@@ -334,7 +334,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 
 <!-- Module 3 補充練習：策略橋接（特例，不併入主 module 格）-->
 <section class="section">
-  <a href="m3-1-practice.html" style="display:block;text-decoration:none;color:inherit;background:rgba(181,112,58,.05);border:1px dashed rgba(181,112,58,.4);border-left:3px solid var(--c-a1);border-radius:var(--radius);padding:22px 24px;transition:background .2s" onmouseover="this.style.background='rgba(181,112,58,.09)'" onmouseout="this.style.background='rgba(181,112,58,.05)'">
+  <a href="m3-1-practice.html" style="display:block;text-decoration:none;color:inherit;background:rgba(20,118,133,.05);border:1px dashed rgba(20,118,133,.4);border-left:3px solid var(--c-a1);border-radius:var(--radius);padding:22px 24px;transition:background .2s" onmouseover="this.style.background='rgba(181,112,58,.09)'" onmouseout="this.style.background='rgba(181,112,58,.05)'">
     <div style="font-size:.68rem;color:var(--c-a1);letter-spacing:1.5px;font-weight:700;margin-bottom:8px">MODULE 3 補充練習 · M4–M5 動手前建議先做</div>
     <div style="font-family:'Shippori Mincho',serif;font-size:1.1rem;font-weight:700;color:var(--c-text);margin-bottom:8px">把關鍵字表變成 10 週內容月曆 <span aria-hidden="true">→</span></div>
     <div style="font-size:.85rem;color:var(--c-muted);line-height:1.75">3-1 找完關鍵字後，用 ChatGPT 把 50 字分群、攤成含主／次要關鍵字、Title 草稿、H2 大綱、內部連結對象的 10 週月曆。這份月曆是 M4-3 寫 Title、M5-1 做內部連結時的素材來源——沒做月曆，下兩節會卡在「我該寫哪一篇」。</div>
